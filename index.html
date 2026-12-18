@@ -9,7 +9,7 @@
          version. Sans lui, le navigateur sert l'ancien CSS avec le nouveau HTML
          (le .htaccess ne désactive le cache que pour index.html). À incrémenter
          à chaque release où main.css change. -->
-    <link rel="stylesheet" href="assets/main.css?v=0.3.6">
+    <link rel="stylesheet" href="assets/main.css?v=0.3.7">
 
 </head>
 <body>
@@ -38,7 +38,12 @@
             <a class="app-dropdown-item app-dropdown-operator" href="../valoVizu/index.html">
                 <span class="app-dropdown-dot"></span>📊 ValoVizu
             </a>
-            <div class="app-dropdown-version">v0.3.6</div>
+            <!-- Réservé aux opérateurs : la classe suffit, la boucle de masquage
+                 par `fromUrl` balaie `.app-dropdown-operator` au chargement. -->
+            <a class="app-dropdown-item app-dropdown-operator" href="../batchRecords/index.html">
+                <span class="app-dropdown-dot"></span>⚙️ batchRecords
+            </a>
+            <div class="app-dropdown-version">v0.3.7</div>
         </div>
     </div>
     <div class="header-title">

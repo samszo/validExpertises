@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.3.7] — 2026-12-18
+
+### Ajouté
+
+**Entrée « batchRecords » dans le menu des outils (`index.html`)**
+Le quatrième outil de la suite rejoint le menu, après ValoVizu et avant le filet
+qui détache Omeka S. L'entrée est réservée aux opérateurs : elle porte
+`app-dropdown-operator`, ce qui suffit — la boucle de masquage par `fromUrl`
+balaie cette classe au chargement, comme le prévoyait le commentaire qui
+l'accompagne. Aucune règle de style n'a été ajoutée, les trois classes employées
+existaient déjà.
+
+L'icône est un engrenage, l'outil exécutant des scripts Python. Elle reprend le
+glyphe du bouton « Paramètres » de la même barre d'en-tête, à la présentation
+près : la variante emoji `U+2699 U+FE0F` s'affiche en couleur comme les autres
+entrées du menu, là où le bouton emploie la variante texte, monochrome.
+
+
 ## [0.3.6] — 2026-10-22
 
 ### Modifié
@@ -499,6 +517,3 @@ Nouvelle section dans les Paramètres avancés (admin uniquement). Affiche au gl
 
 **Template email DU mis à jour (`index.html`)**
 Nouveau texte fourni par le SVR — formule d'ouverture inclusive généraliste, description du contexte ScanR et du préfiltrage SVR, deux liens distincts (suivi labo + validation personnelle de l'EC).
-
-
- 
